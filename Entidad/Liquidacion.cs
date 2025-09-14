@@ -8,16 +8,16 @@ namespace Entidad
 {
     public class Liquidacion
     {
-        public string Tipovehiculo { get; set; }
+        public int Tipovehiculo { get; set; }
         public string Placa { get; set; }
         public int Horasparqueo { get; set; }
         public string Marca { get; set; }
-        public double ValorDejadoPagar { get; set; }
-        public double ValorCalculado { get; set; }
-        public double ValorFinal { get; set; }
-        public double ValorMinimo { get; set; }
+        public decimal ValorDejadoPagar { get; set; }
+        public decimal ValorCalculado { get; set; }
+        public decimal ValorFinal { get; set; }
+        public decimal ValorMinimo { get; set; } = 4000;
     
-        public Liquidacion(string tipovehiculo, string placa,int horas, string marca, double valordejadopagar, double valorcalculado, double valorfinal, double valorminimo)
+        public Liquidacion(int tipovehiculo, string placa,int horas, string marca, decimal valordejadopagar, decimal valorcalculado, decimal valorfinal, decimal valorminimo)
         {
             Tipovehiculo= tipovehiculo;
             Placa = placa;

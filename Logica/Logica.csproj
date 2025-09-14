@@ -41,10 +41,15 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="LogicaLiquidacion.cs" />
+    <Compile Include="IcrudLiquidacion.cs" />
+    <Compile Include="ServicioLiquid.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
+    <ProjectReference Include="..\Datos\Datos.csproj">
+      <Project>{1c9a0105-b15f-40e0-93fc-d10fe902987c}</Project>
+      <Name>Datos</Name>
+    </ProjectReference>
     <ProjectReference Include="..\Entidad\Entidad.csproj">
       <Project>{2d8b25cd-d781-424b-8426-e22c6d24ad4b}</Project>
       <Name>Entidad</Name>
